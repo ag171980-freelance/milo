@@ -1,0 +1,10 @@
+# Sitio de la demo estática. En Netlify: Base directory = demo.
+# Este archivo evita que se use el netlify.toml de la raíz, que publica frontend/.
+[build]
+  command = "echo 'Demo estatica, sin build'"
+  publish = "."
+
+[[headers]]
+  for = "/sw.js"
+  [headers.values]
+    Cache-Control = "no-cache"
