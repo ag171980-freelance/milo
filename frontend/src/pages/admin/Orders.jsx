@@ -59,7 +59,7 @@ export default function Orders({ call }) {
           }
         }
         seen.current = new Set(ids);
-        document.title = d.stats.queue ? `(${d.stats.queue}) Pedidos · Copiá Fácil` : 'Pedidos · Copiá Fácil';
+        document.title = d.stats.queue ? `(${d.stats.queue}) Pedidos · Carilla` : 'Pedidos · Carilla';
       }
       setData(d);
       setError('');
@@ -133,7 +133,7 @@ export default function Orders({ call }) {
       {data.shop.trialEndsAt && (
         data.shop.trialEnded ? (
           <div className="alert alert-bad">
-            Tu semana de prueba terminó y tu página dejó de recibir pedidos. Escribinos para seguir usando Copiá Fácil.
+            Tu semana de prueba terminó y tu página dejó de recibir pedidos. Escribinos para seguir usando Carilla.
           </div>
         ) : (
           <div className="alert alert-info">

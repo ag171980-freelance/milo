@@ -4,11 +4,11 @@ import { OPERADOR } from '../legal.js';
 
 export function Logo({ to = '/' }) {
   return (
-    <Link to={to} className="brand" aria-label="Copiá Fácil, inicio">
+    <Link to={to} className="brand" aria-label="Carilla, inicio">
       <span className="logo" aria-hidden="true">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"><path d="M7 9V3h10v6" /><rect x="3" y="9" width="18" height="8" rx="2" /><path d="M7 14h10v7H7z" /></svg>
       </span>
-      <b>Copiá Fácil</b>
+      <b>Carilla</b>
     </Link>
   );
 }
@@ -77,7 +77,7 @@ export function LegalFooter({ shop }) {
           {l?.phone ? ` · ${l.phone}` : ''}
         </div>
       )}
-      <div>Copiá Fácil es un producto de {OPERADOR.marca || OPERADOR.titular} · Pagos con Mercado Pago</div>
+      <div>Carilla es un producto de {OPERADOR.marca || OPERADOR.titular} · Pagos con Mercado Pago</div>
     </footer>
   );
 }

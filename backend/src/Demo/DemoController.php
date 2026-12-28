@@ -51,6 +51,7 @@ final class DemoController
             'phone' => $req->str('phone', 40),
             'email' => mb_strtolower($req->str('email', 160)),
             'message' => $req->str('message', 500),
+            'plan' => $req->enum('plan', ['no_se', 'sin_dominio', 'con_dominio'], 'no_se'),
         ];
 
         $errors = [];
@@ -75,8 +76,8 @@ final class DemoController
         }
 
         $this->db->prepare(
-            'INSERT INTO demo_requests (name, shop_name, address, phone, email, message, ip_hash)
-             VALUES (:name, :shop_name, :address, :phone, :email, :message, :ip)',
+            'INSERT INTO demo_requests (name, shop_name, address, phone, email, message, plan, ip_hash)
+             VALUES (:name, :shop_name, :address, :phone, :email, :message, :plan, :ip)',
         )->execute($data + ['ip' => $this->crypto->hmac('ip|' . $ip)]);
 
         $this->notify($data);
@@ -96,7 +97,7 @@ final class DemoController
         $clean = static fn (string $v): string => str_replace(["\r", "\n"], ' ', $v);
         $body = "Nueva solicitud de demo\n\n"
             . "Nombre: {$d['name']}\nLocal: {$d['shop_name']}\nDirección: {$d['address']}\n"
-            . "Teléfono: {$d['phone']}\nMail: {$d['email']}\n\nMensaje:\n{$d['message']}\n";
+            . "Teléfono: {$d['phone']}\nMail: {$d['email']}\nPlan: {$d['plan']}\n\nMensaje:\n{$d['message']}\n";
 
         @mail(
             $to,

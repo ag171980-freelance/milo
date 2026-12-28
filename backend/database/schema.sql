@@ -1,4 +1,4 @@
--- Copiá Fácil · esquema completo
+-- Carilla · esquema completo
 --
 -- Una sola base para todos los locales. Toda tabla que pertenece a un
 -- local lleva tenant_id y TODA consulta filtra por él.
@@ -202,6 +202,7 @@ CREATE TABLE IF NOT EXISTS demo_requests (
   phone       VARCHAR(40)  NOT NULL DEFAULT '',
   email       VARCHAR(160) NOT NULL,
   message     VARCHAR(500) NOT NULL DEFAULT '',
+  plan        ENUM('no_se','sin_dominio','con_dominio') NOT NULL DEFAULT 'no_se',
   status      ENUM('nueva','contactada','activada','descartada') NOT NULL DEFAULT 'nueva',
   ip_hash     CHAR(64)     NOT NULL DEFAULT '',
   created_at  DATETIME     NOT NULL DEFAULT CURRENT_TIMESTAMP,

@@ -4,7 +4,7 @@ import { Logo } from '../../components/ui.jsx';
 import { ULTIMA_ACTUALIZACION } from '../../legal.js';
 
 export default function LegalLayout({ title, children, updated = true }) {
-  useEffect(() => { document.title = `${title} · Copiá Fácil`; window.scrollTo(0, 0); }, [title]);
+  useEffect(() => { document.title = `${title} · Carilla`; window.scrollTo(0, 0); }, [title]);
 
   return (
     <div className="doc gutter">

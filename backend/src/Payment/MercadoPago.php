@@ -11,7 +11,7 @@ use CopiaFacil\Support\HttpException;
  *
  * Cada local conecta SU cuenta: el access token se carga desde el panel,
  * se guarda cifrado y se usa sólo para los pedidos de ese local. La plata
- * va directo a la cuenta del local; Copiá Fácil no la toca.
+ * va directo a la cuenta del local; Carilla no la toca.
  *
  * Checkout Pro: se crea una preferencia con el total, el cliente paga en
  * Mercado Pago y vuelve. Lo que vuelve en la URL no se cree nunca: el

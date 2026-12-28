@@ -10,10 +10,10 @@
 export const OPERADOR = {
   titular: 'Alexis Gutierrez',
   marca: 'Austral Solutions',
-  cuit: '[CUIT]',
-  domicilio: '[DOMICILIO LEGAL, CABA]',
-  email: '[EMAIL DE CONTACTO]',
-  emailPrivacidad: '[EMAIL PARA DATOS PERSONALES]',
+  cuit: '20-42934523-6',
+  domicilio: 'Gallo 541, CABA',
+  email: 'devnicolasg@gmail.com',
+  emailPrivacidad: 'devnicolasg@gmail.com',
 };
 
 // Cómo se nombra al operador en los textos legales: «Juan Pérez (Austral Solutions)».

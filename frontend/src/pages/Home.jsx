@@ -2,10 +2,12 @@ import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Logo, LegalFooter } from '../components/ui.jsx';
 import DemoForm from '../components/DemoForm.jsx';
+import { money } from '../lib.js';
+import { PLANES, LANZAMIENTO } from '../planes.js';
 
 export default function Home() {
   useEffect(() => {
-    document.title = 'Copiá Fácil · Pedidos de impresión por QR';
+    document.title = 'Carilla · Pedidos de impresión por QR';
     // Si alguien llega con /#demo (por ejemplo desde un volante), va directo al formulario.
     if (window.location.hash === '#demo') document.getElementById('demo')?.scrollIntoView();
   }, []);
@@ -42,6 +44,24 @@ export default function Home() {
           <li><b>Imprimís y avisás</b><span>Abrís el archivo desde tu panel, lo imprimís y marcás listo. Les llega el aviso.</span></li>
         </ol>
 
+        <section className="plans" aria-labelledby="planes-t">
+          <h2 id="planes-t">Elegí con o sin dominio propio</h2>
+          <p>Los dos incluyen tu página, tu QR, tu panel y el hosting. No cobramos comisión por pedido.</p>
+          <div className="plans-in">
+            {PLANES.map((p) => (
+              <div className="plan" key={p.id}>
+                <h3>{p.nombre}</h3>
+                <p>{p.detalle}</p>
+                <div className="plan-price"><b>{money(p.lanzamiento)}</b> <span>por mes, los primeros {LANZAMIENTO.meses} meses</span></div>
+                <div className="plan-after">Después, {money(p.normal)} por mes</div>
+              </div>
+            ))}
+          </div>
+          <p className="plans-note">
+            Precio de lanzamiento para los primeros {LANZAMIENTO.locales} locales. Pasado ese cupo, se paga el precio normal desde el primer mes.
+          </p>
+        </section>
+
         <section id="demo" className="demo">
           <div className="demo-copy">
             <h2>Probalo una semana en tu local, gratis</h2>
@@ -50,6 +70,7 @@ export default function Home() {
               <li>Sin tarjeta ni compromiso</li>
               <li>Te ayudamos a conectar tu Mercado Pago</li>
               <li>Los pagos van directo a tu cuenta</li>
+              <li>Después de la prueba, un abono mensual</li>
             </ul>
           </div>
           <div className="demo-form">

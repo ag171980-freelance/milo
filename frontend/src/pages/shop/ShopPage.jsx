@@ -64,7 +64,7 @@ export default function ShopPage() {
 
   useEffect(() => {
     api(`/t/${slug}`)
-      .then((d) => { setShop(d.shop); document.title = `${d.shop.name} · Copiá Fácil`; })
+      .then((d) => { setShop(d.shop); document.title = `${d.shop.name} · Carilla`; })
       .catch((e) => setLoadError(e));
   }, [slug]);
 

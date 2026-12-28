@@ -1,10 +1,11 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { api } from '../lib.js';
+import { Segmented } from './ui.jsx';
 
 /** Formulario de «Pedí tu demo gratis de una semana», para comercios. */
 export default function DemoForm() {
-  const [f, setF] = useState({ name: '', shopName: '', address: '', phone: '', email: '', message: '', website: '' });
+  const [f, setF] = useState({ name: '', shopName: '', address: '', phone: '', email: '', message: '', plan: 'no_se', website: '' });
   const [accept, setAccept] = useState(false);
   const [fields, setFields] = useState({});
   const [error, setError] = useState('');
@@ -63,6 +64,14 @@ export default function DemoForm() {
       <div className="field">
         <label className="lbl" htmlFor="d-address">Dirección o barrio <span className="muted" style={{ fontWeight: 400 }}>(opcional)</span></label>
         <input id="d-address" className="txt" autoComplete="street-address" value={f.address} onChange={set('address')} />
+      </div>
+      <div className="field">
+        <span className="lbl">¿Qué plan te interesa?</span>
+        <Segmented label="Plan" value={f.plan} onChange={(plan) => setF({ ...f, plan })} options={[
+          { value: 'sin_dominio', label: 'Sin dominio' },
+          { value: 'con_dominio', label: 'Con dominio' },
+          { value: 'no_se', label: 'No sé' },
+        ]} />
       </div>
       <div className="field">
         <label className="lbl" htmlFor="d-message">¿Algo que quieras contarnos? <span className="muted" style={{ fontWeight: 400 }}>(opcional)</span></label>

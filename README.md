@@ -1,4 +1,4 @@
-# Copiá Fácil
+# Carilla
 
 Pedidos de impresión por QR para kioscos, locutorios y fotocopiadoras.
 El cliente escanea el QR del local, sube el archivo, elige opciones y paga

@@ -31,7 +31,7 @@ export default function AdminApp() {
   }, [token]);
 
   useEffect(() => {
-    document.title = 'Panel · Copiá Fácil';
+    document.title = 'Panel · Carilla';
     if (!token) return;
     call('/admin/me').then((d) => setUser(d.user)).catch(() => {});
   }, [token, call]);

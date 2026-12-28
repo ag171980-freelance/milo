@@ -7,7 +7,7 @@ export default function Terminos() {
     <LegalLayout title="Términos y condiciones">
       <h2>1. Quiénes somos</h2>
       <p>
-        Copiá Fácil (la «Plataforma») es un servicio tecnológico operado por {OPERADOR_LEGAL}, CUIT {OPERADOR.cuit}, con
+        Carilla (la «Plataforma») es un servicio tecnológico operado por {OPERADOR_LEGAL}, CUIT {OPERADOR.cuit}, con
         domicilio en {OPERADOR.domicilio} («nosotros»). La Plataforma permite que cualquier persona (el «Cliente») envíe archivos
         para imprimir a comercios adheridos (cada uno, el «Local»), elija opciones de impresión y pague en línea.
       </p>

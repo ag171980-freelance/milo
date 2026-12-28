@@ -5,14 +5,14 @@ export default function Comercios() {
   return (
     <LegalLayout title="Términos para comercios">
       <p>
-        Estos términos regulan la relación entre {OPERADOR_LEGAL}, CUIT {OPERADOR.cuit} («Copiá Fácil»), y cada comercio que usa la
+        Estos términos regulan la relación entre {OPERADOR_LEGAL}, CUIT {OPERADOR.cuit} («Carilla»), y cada comercio que usa la
         Plataforma para recibir pedidos de impresión (el «Local»). Al activar su cuenta, el Local los acepta.
       </p>
 
       <h2>1. El servicio</h2>
       <p>
-        Copiá Fácil le da al Local una página para recibir pedidos (con su QR), un panel para gestionarlos y la integración con la cuenta de
-        Mercado Pago del Local para cobrarlos y devolverlos. Copiá Fácil no imprime, no vende, no cobra por cuenta del Local y no recibe
+        Carilla le da al Local una página para recibir pedidos (con su QR), un panel para gestionarlos y la integración con la cuenta de
+        Mercado Pago del Local para cobrarlos y devolverlos. Carilla no imprime, no vende, no cobra por cuenta del Local y no recibe
         el dinero de los pedidos.
       </p>
 
@@ -34,11 +34,11 @@ export default function Comercios() {
 
       <h2>4. Datos personales de los clientes</h2>
       <p>
-        Respecto de los datos de los pedidos, el Local es el <b>responsable del tratamiento</b> y Copiá Fácil presta el servicio de tratamiento
+        Respecto de los datos de los pedidos, el Local es el <b>responsable del tratamiento</b> y Carilla presta el servicio de tratamiento
         por su cuenta, según el art. 25 de la Ley 25.326. En consecuencia:
       </p>
       <ul>
-        <li>Copiá Fácil trata esos datos sólo para prestar el servicio y según estas instrucciones, con medidas de seguridad y confidencialidad, y no los usa para fines propios ni los cede, salvo a los proveedores de infraestructura necesarios o por obligación legal.</li>
+        <li>Carilla trata esos datos sólo para prestar el servicio y según estas instrucciones, con medidas de seguridad y confidencialidad, y no los usa para fines propios ni los cede, salvo a los proveedores de infraestructura necesarios o por obligación legal.</li>
         <li>Los archivos se eliminan automáticamente {RETENCION_HORAS} horas después de cerrado el pedido y, como máximo, a las {RETENCION_MAX_HORAS} horas de subidos.</li>
         <li>El Local se obliga a usar los archivos sólo para imprimir el pedido, a no descargarlos más allá de lo necesario para hacerlo y a no conservar copias.</li>
         <li>El Local atiende, con nuestra colaboración, los pedidos de acceso, rectificación o supresión de sus clientes.</li>
@@ -48,14 +48,17 @@ export default function Comercios() {
       <h2>5. Mercado Pago</h2>
       <p>
         El Local cobra con su propia cuenta de Mercado Pago y queda sujeto a los términos, comisiones y plazos de acreditación de Mercado
-        Pago, que corren por su cuenta. El Local carga su access token en el panel. Copiá Fácil lo guarda cifrado y lo usa sólo para crear
+        Pago, que corren por su cuenta. El Local carga su access token en el panel. Carilla lo guarda cifrado y lo usa sólo para crear
         los cobros, consultar su estado y hacer devoluciones de los pedidos del Local. El Local puede desconectarlo desde el panel o
-        revocarlo desde Mercado Pago en cualquier momento. Copiá Fácil no es agente de pago ni procesador de pagos.
+        revocarlo desde Mercado Pago en cualquier momento. Carilla no es agente de pago ni procesador de pagos.
       </p>
 
       <h2>6. Precio del servicio</h2>
       <p>
-        [COMPLETAR: plan, abono mensual o comisión por pedido, medio y fecha de pago, y período de prueba si lo hay.] Copiá Fácil emite la
+        El servicio se paga con un abono mensual en pesos, mediante una suscripción de Mercado Pago. El monto es el informado al Local
+        al contratar, según el plan elegido, e incluye el alojamiento (hosting) de su página y de su panel. No incluye el registro ni la
+        renovación de un dominio propio, que paga el Local y queda a su nombre. Si se acordó un período de prueba gratis, el abono
+        empieza a cobrarse cuando ese período termina y el Local decide continuar. Carilla no cobra comisión por pedido y emite la
         factura correspondiente por su servicio. Avisaremos cualquier cambio de precio con al menos 30 días de anticipación. Si el Local no
         está de acuerdo, puede dar de baja la cuenta antes de que el cambio entre en vigencia.
       </p>
@@ -69,14 +72,14 @@ export default function Comercios() {
 
       <h2>8. Responsabilidad</h2>
       <p>
-        Copiá Fácil no responde por el contenido de los archivos, por la calidad de las impresiones ni por la relación comercial entre el Local
-        y sus clientes. Salvo dolo o culpa grave, la responsabilidad total de Copiá Fácil frente al Local se limita al monto que el Local
+        Carilla no responde por el contenido de los archivos, por la calidad de las impresiones ni por la relación comercial entre el Local
+        y sus clientes. Salvo dolo o culpa grave, la responsabilidad total de Carilla frente al Local se limita al monto que el Local
         haya pagado por el servicio en los tres meses anteriores al hecho que origine el reclamo.
       </p>
 
       <h2>9. Propiedad intelectual</h2>
       <p>
-        La Plataforma, su código, diseño y marca pertenecen a Copiá Fácil. El Local recibe una licencia de uso no exclusiva e intransferible
+        La Plataforma, su código, diseño y marca pertenecen a Carilla. El Local recibe una licencia de uso no exclusiva e intransferible
         mientras su cuenta esté activa. El Local nos autoriza a mostrar su nombre en la Plataforma y en el QR que genera.
       </p>
 

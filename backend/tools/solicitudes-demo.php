@@ -45,6 +45,7 @@ foreach ($rows as $r) {
     echo "#{$r['id']} · {$r['created_at']} · {$r['status']}\n";
     echo "{$r['shop_name']} — {$r['name']}\n";
     echo "{$r['email']}" . ($r['phone'] !== '' ? " · {$r['phone']}" : '') . "\n";
+    echo 'Plan: ' . ['sin_dominio' => 'sin dominio propio', 'con_dominio' => 'con dominio propio', 'no_se' => 'no sabe'][$r['plan']] . "\n";
     if ($r['address'] !== '') {
         echo "{$r['address']}\n";
     }

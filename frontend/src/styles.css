@@ -1,4 +1,4 @@
-/* Copiá Fácil — un acento (amarillo resaltador), neutros apenas verdosos, pocos bordes. */
+/* Carilla — un acento (amarillo resaltador), neutros apenas verdosos, pocos bordes. */
 :root {
   --paper: #F5F6F2; --surface: #FFFFFF; --sunken: #F0F1EC; --ink: #16181D; --muted: #6A6F78; --line: #E3E5DF;
   --accent: #FFD12E; --accent-ink: #1F1A00; --accent-soft: #FFF6CC;
@@ -255,6 +255,26 @@ details.more[open] summary { margin-bottom: 14px; }
   .stats { gap: 18px; }
 }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+
+/* planes (home): un solo panel partido en dos, no dos tarjetas */
+.plans { margin-top: 56px; }
+.plans h2 { font-family: var(--f-display); font-weight: 800; font-size: 28px; line-height: 1.1; letter-spacing: -.02em; margin: 0 0 10px; }
+.plans > p { color: var(--muted); margin: 0; max-width: 60ch; }
+.plans-in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); margin-top: 20px; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; }
+.plan { display: flex; flex-direction: column; padding: 24px 28px; }
+.plan + .plan { border-left: 1px solid var(--line); }
+.plan h3 { margin: 0 0 4px; font-size: 17px; }
+.plan p { margin: 0 0 20px; color: var(--muted); font-size: 14px; }
+.plan-price { margin-top: auto; }
+.plan-price b { font-family: var(--f-mono); font-size: 30px; line-height: 1.2; letter-spacing: -.02em; }
+.plan-price span { display: block; font-size: 14px; }
+.plan-after { margin-top: 6px; font-size: 14px; color: var(--muted); }
+.plans > .plans-note { margin-top: 12px; font-size: 13px; }
+@media (max-width: 760px) {
+  .plans-in { grid-template-columns: minmax(0, 1fr); }
+  .plan { padding: 20px; }
+  .plan + .plan { border-left: 0; border-top: 1px solid var(--line); }
+}
 
 /* demo de una semana (home) */
 .demo { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 32px; align-items: start; margin-top: 48px; padding: 28px; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; scroll-margin-top: 16px; position: relative; }

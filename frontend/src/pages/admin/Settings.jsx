@@ -234,7 +234,7 @@ function MercadoPagoCard({ s, call, onChange, showToast }) {
   return (
     <section className="card">
       <h2>Mercado Pago</h2>
-      <p className="muted">Los pagos de tus clientes entran directo a tu cuenta de Mercado Pago. Copiá Fácil no toca la plata.</p>
+      <p className="muted">Los pagos de tus clientes entran directo a tu cuenta de Mercado Pago. Carilla no toca la plata.</p>
 
       {returnMsg && <div className={`alert ${returnMsg.ok ? 'alert-ok' : 'alert-bad'}`} role="status">{returnMsg.text}</div>}
 

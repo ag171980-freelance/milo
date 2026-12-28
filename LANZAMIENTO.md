@@ -88,7 +88,7 @@ Ya está implementado. Verificá que siga visible después de cada cambio de dis
 
 ## 7. Marca y dominio
 
-- [ ] Buscar «Copiá Fácil» en el INPI y registrar la marca (clase 42, y
+- [ ] Buscar «Carilla» en el INPI y registrar la marca (clase 42, y
       evaluar la 40).
 - [ ] Registrar el dominio en NIC Argentina (`.com.ar`) y, si está libre, el
       `.com`.

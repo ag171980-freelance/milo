@@ -6,7 +6,7 @@ export default function Privacidad() {
     <LegalLayout title="Política de privacidad">
       <h2>1. Quién trata tus datos</h2>
       <p>
-        Esta política explica cómo se tratan los datos personales en Copiá Fácil, según la Ley 25.326 de Protección de los Datos Personales
+        Esta política explica cómo se tratan los datos personales en Carilla, según la Ley 25.326 de Protección de los Datos Personales
         y su Decreto reglamentario 1558/2001.
       </p>
       <ul>
